@@ -3,6 +3,7 @@ import java.util.Scanner;
 
 public class Main {
     public static Scanner sc=new Scanner(System.in);
+    public static ABB arbol = new ABB();
     public static int opc=0;
     public static void main(String[] args) {
         do{
