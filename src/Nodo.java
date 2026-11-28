@@ -1,7 +1,7 @@
 public class Nodo {
-    String dato;
-    Nodo izq;
-    Nodo der;
+    private String dato;
+    private Nodo izq;
+    private Nodo der;
 
     public Nodo(String dato) {
         this.dato = dato;
